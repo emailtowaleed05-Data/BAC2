@@ -1,0 +1,1 @@
+Final fixed BULADEV + ASA website. Contact nav duplicate removed, FAQ redesigned, and reveal animation smoothed by waiting for full page load and removing stagger delays.
